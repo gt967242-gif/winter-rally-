@@ -1799,7 +1799,7 @@ for(const r of roads)line(r.p,Math.max(2,r.w*2*k),'#8a93a5');line([...P1,P1[0]],
 for(const o of Object.values(others))dot_(o.x,o.z,5,'#2f6bff');
 c.save();c.translate(X(x),Y(z));c.rotate(-a);c.fillStyle='#e0312a';c.beginPath();c.moveTo(0,-11);c.lineTo(7,8);c.lineTo(-7,8);c.fill();c.restore();
 c.fillStyle='#14294a';c.font='14px Roboto';c.textAlign='center';c.fillText('Ивановка · © OpenStreetMap · нажмите, чтобы закрыть',W_/2,H_-12)}};
-const btn=document.createElement('button');$('solo').before(btn);
+const btn=document.createElement('button');btn.className='keep';$('solo').before(btn);
 window.setMap=(id,keep)=>{window.M2=id?map2:null;window.mapId=id;window.MS=id?'_iv':'';
 P.forEach((p,i)=>{p.copy((id?P1:P0)[i]);D[i].copy((id?D1:D0)[i])});btn.textContent='Карта: '+(id?'Ивановка':'Перевал (старая)');
 if(keep)try{localStorage.setItem('wr2map',id)}catch(e){}reset()};
